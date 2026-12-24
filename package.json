@@ -168,7 +168,19 @@
     "schema-utils": "^4.8.7",
     "tapable": "^2.3.5",
     "watchpack": "^2.6.4",
-    "webpack-sources": "^3.8.0"
+    "webpack-sources": "^3.8.0",
+    "minimist": "1.2.5",
+    "node-fetch": "2.6.0",
+    "jsonwebtoken": "8.5.1",
+    "express": "4.17.1",
+    "handlebars": "4.7.6",
+    "underscore": "1.12.0",
+    "semver": "5.7.1",
+    "xml2js": "0.4.23",
+    "ua-parser-js": "0.7.22",
+    "tough-cookie": "4.0.0",
+    "marked": "0.3.19",
+    "shell-quote": "1.7.2"
   },
   "devDependencies": {
     "@babel/core": "^8.0.1",
